@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BLIGHT</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #1d3038; color: #d5e2e4; font: 12px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      canvas#view { display: block; width: 100vw; height: 100vh; outline: none; cursor: grab; touch-action: none; }
+      #hud { position: fixed; inset: 0; pointer-events: none; user-select: none; }
+      #hud.hidden { display: none; }
+      #hud .panel { position: absolute; top: 14px; padding: 12px 14px; background: rgba(8, 16, 20, 0.62); border: 1px solid rgba(140, 200, 210, 0.16); border-radius: 8px; backdrop-filter: blur(6px); }
+      #hud .left { left: 14px; }
+      #hud .right { right: 14px; min-width: 250px; max-width: 320px; }
+      #hud h1 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #f0e2c4; }
+      #hud h1 span { color: #6fb7c4; font-weight: 400; }
+      #hud table { border-collapse: collapse; }
+      #hud td { padding: 1px 10px 1px 0; vertical-align: top; }
+      #hud kbd { font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; color: #f0e2c4; background: rgba(240, 226, 196, 0.08); border: 1px solid rgba(240, 226, 196, 0.2); border-radius: 3px; padding: 0 4px; white-space: nowrap; }
+      #hud .state { font-size: 24px; font-weight: 600; letter-spacing: 0.04em; color: #f0e2c4; margin-bottom: 6px; }
+      #hud .row { display: flex; justify-content: space-between; gap: 14px; }
+      #hud .row span { color: #7fa3ab; }
+      #hud .row b { font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 500; text-align: right; }
+      #hud .clips { margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(140, 200, 210, 0.16); font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      #hud .clips tr.ok td:last-child { color: #8fd6a0; }
+      #hud .clips tr.fb td:last-child { color: #e0c070; }
+      #hud .clips tr.missing td:last-child { color: #c97b6f; }
+      #hud .clips .raw { margin-top: 6px; color: #7fa3ab; display: flex; flex-wrap: wrap; gap: 4px 10px; }
+      /* loading screen: covers the canvas (the warm-up frames render behind it) until the first real frame */
+      #loading { position: fixed; inset: 0; z-index: 20; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 12vh; background: radial-gradient(ellipse at 50% 38%, #1a262b 0%, #0b1114 62%, #06090b 100%); transition: opacity 0.6s ease; }
+      #loading .title { position: absolute; top: 36vh; font: 400 28px/1 Georgia, 'Times New Roman', serif; letter-spacing: 0.34em; text-indent: 0.34em; text-transform: uppercase; color: #d9c9a3; opacity: 0.9; }
+      #loading .title small { display: block; margin-top: 14px; font: 400 11px/1 ui-sans-serif, system-ui, sans-serif; letter-spacing: 0.3em; text-indent: 0.3em; text-align: center; color: #6f8f97; }
+      #loading .label { letter-spacing: 0.08em; color: #9fb4b9; margin-bottom: 10px; min-height: 1.4em; }
+      #loading .bar { width: min(420px, 60vw); height: 3px; background: rgba(140, 200, 210, 0.14); border-radius: 2px; overflow: hidden; }
+      #loading .bar i { display: block; height: 100%; background: linear-gradient(90deg, #8a6a3a, #e6cf9a); transform-origin: 0 50%; transform: scaleX(0); transition: transform 0.18s linear; }
+      #loading .pct { margin-top: 8px; font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; color: #5f7c84; }
+      #loading.done { opacity: 0; pointer-events: none; }
+      #loading.error .label { color: #ff9c8c; }
+      #loading.error .bar, #loading.error .pct { display: none; }
+    </style>
+  </head>
+  <body>
+    <canvas id="view" tabindex="0"></canvas>
+    <div id="hud"></div>
+    <div id="loading"><div class="title">Blight<small>the siege gatehouse</small></div><div class="label">Loading…</div><div class="bar"><i></i></div><div class="pct">0%</div></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

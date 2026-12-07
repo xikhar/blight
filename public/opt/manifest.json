@@ -1,0 +1,1351 @@
+{
+ "files": {
+  "knight.glb": "opt/knight.glb",
+  "knight.variants.glb": "opt/knight.variants.glb",
+  "assets/barrel.glb": "opt/assets/barrel.glb",
+  "assets/campfire.glb": "opt/assets/campfire.glb",
+  "assets/crate.glb": "opt/assets/crate.glb",
+  "assets/hall_throne.glb": "opt/assets/hall_throne.glb",
+  "assets/hall_brazier.glb": "opt/assets/hall_brazier.glb",
+  "assets/debris_planks.glb": "opt/assets/debris_planks.glb",
+  "assets/hall_truss.glb": "opt/assets/hall_truss.glb",
+  "assets/battering_ram.glb": "opt/assets/battering_ram.glb",
+  "assets/cart.glb": "opt/assets/cart.glb",
+  "assets/hall_pier.glb": "opt/assets/hall_pier.glb",
+  "assets/hall_wall_bay.glb": "opt/assets/hall_wall_bay.glb",
+  "assets/palisade.glb": "opt/assets/palisade.glb",
+  "assets/cart_broken.glb": "opt/assets/cart_broken.glb",
+  "assets/bridge_parapet.glb": "opt/assets/bridge_parapet.glb",
+  "assets/mantlet.glb": "opt/assets/mantlet.glb",
+  "assets/gate_door_broken.glb": "opt/assets/gate_door_broken.glb",
+  "assets/trebuchet_arm.glb": "opt/assets/trebuchet_arm.glb",
+  "assets/rubble_pile.glb": "opt/assets/rubble_pile.glb",
+  "assets/portcullis.glb": "opt/assets/portcullis.glb",
+  "assets/rock_outcrop.glb": "opt/assets/rock_outcrop.glb",
+  "assets/trebuchet_frame.glb": "opt/assets/trebuchet_frame.glb",
+  "assets/wall_ruined.glb": "opt/assets/wall_ruined.glb",
+  "assets/curtain_wall.glb": "opt/assets/curtain_wall.glb",
+  "assets/tower.glb": "opt/assets/tower.glb",
+  "assets/gate_arch.glb": "opt/assets/gate_arch.glb",
+  "tex/moss.png": "opt/tex/moss.ktx2",
+  "tex/sky2.png": "opt/tex/sky2.webp",
+  "tex/cobble.png": "opt/tex/cobble.webp",
+  "tex/dirt.png": "opt/tex/dirt.webp",
+  "tex/stone.png": "opt/tex/stone.webp",
+  "tex/hall_floor.png": "opt/tex/hall_floor.webp",
+  "tex/banner_red.png": "opt/tex/banner_red.webp",
+  "tex/banner_blue.png": "opt/tex/banner_blue.webp",
+  "tex/matte_castle.png": "opt/tex/matte_castle.webp",
+  "tex/matte_hills.png": "opt/tex/matte_hills.webp"
+ },
+ "lod": {
+  "knight": {
+   "lod1": {
+    "url": "opt/knight.lod1.glb",
+    "tris": 73514,
+    "mb": 3.47
+   },
+   "shadow": {
+    "url": "opt/knight.shadow.glb",
+    "tris": 17071,
+    "mb": 1
+   }
+  }
+ },
+ "report": {
+  "knight.glb": {
+   "fromMB": 82.91,
+   "toMB": 33.5,
+   "textures": [
+    {
+     "name": "cape_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "1536x1536",
+     "kb": 2389,
+     "fromKb": 2254
+    },
+    {
+     "name": "cape_orm",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 200,
+     "fromKb": 1343
+    },
+    {
+     "name": "cape_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "uastc",
+     "size": "1536x1536",
+     "kb": 2166,
+     "fromKb": 6431
+    },
+    {
+     "name": "shield_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "1536x1536",
+     "kb": 1833,
+     "fromKb": 1577
+    },
+    {
+     "name": "shield_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 241,
+     "fromKb": 1393
+    },
+    {
+     "name": "shield_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1536x1536",
+     "kb": 386,
+     "fromKb": 724
+    },
+    {
+     "name": "sword_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "1024x1024",
+     "kb": 784,
+     "fromKb": 751
+    },
+    {
+     "name": "sword_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 200,
+     "fromKb": 626
+    },
+    {
+     "name": "sword_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 178,
+     "fromKb": 374
+    },
+    {
+     "name": "helmet_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "1536x1536",
+     "kb": 1893,
+     "fromKb": 4698
+    },
+    {
+     "name": "helmet_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "uastc",
+     "size": "1024x1024",
+     "kb": 790,
+     "fromKb": 1329
+    },
+    {
+     "name": "helmet_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1536x1536",
+     "kb": 401,
+     "fromKb": 2391
+    },
+    {
+     "name": "cuirass_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "1536x1536",
+     "kb": 1813,
+     "fromKb": 4217
+    },
+    {
+     "name": "cuirass_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "uastc",
+     "size": "1024x1024",
+     "kb": 816,
+     "fromKb": 1463
+    },
+    {
+     "name": "cuirass_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1536x1536",
+     "kb": 399,
+     "fromKb": 2574
+    },
+    {
+     "name": "pauldron_l_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "1536x1536",
+     "kb": 1886,
+     "fromKb": 4011
+    },
+    {
+     "name": "pauldron_l_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 218,
+     "fromKb": 1057
+    },
+    {
+     "name": "pauldron_l_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1536x1536",
+     "kb": 406,
+     "fromKb": 2163
+    },
+    {
+     "name": "arm_l_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "1024x1024",
+     "kb": 863,
+     "fromKb": 1307
+    },
+    {
+     "name": "arm_l_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 219,
+     "fromKb": 922
+    },
+    {
+     "name": "arm_l_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 190,
+     "fromKb": 555
+    },
+    {
+     "name": "gauntlet_l_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "1024x1024",
+     "kb": 740,
+     "fromKb": 980
+    },
+    {
+     "name": "gauntlet_l_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 224,
+     "fromKb": 1251
+    },
+    {
+     "name": "gauntlet_l_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 196,
+     "fromKb": 674
+    },
+    {
+     "name": "waist_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "1024x1024",
+     "kb": 1107,
+     "fromKb": 2294
+    },
+    {
+     "name": "waist_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 282,
+     "fromKb": 1830
+    },
+    {
+     "name": "waist_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 256,
+     "fromKb": 1197
+    },
+    {
+     "name": "undersuit_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 256,
+     "fromKb": 752
+    },
+    {
+     "name": "undersuit_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 65,
+     "fromKb": 67
+    },
+    {
+     "name": "undersuit_ORM",
+     "slots": "metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 116,
+     "fromKb": 286
+    },
+    {
+     "name": "leg_l_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "1024x1024",
+     "kb": 1020,
+     "fromKb": 1597
+    },
+    {
+     "name": "leg_l_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 261,
+     "fromKb": 1279
+    },
+    {
+     "name": "leg_l_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 230,
+     "fromKb": 834
+    },
+    {
+     "name": "sabaton_l_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "1024x1024",
+     "kb": 850,
+     "fromKb": 1070
+    },
+    {
+     "name": "sabaton_l_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 234,
+     "fromKb": 1069
+    },
+    {
+     "name": "sabaton_l_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 213,
+     "fromKb": 668
+    },
+    {
+     "name": "tabard_back_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "512x1024",
+     "kb": 542,
+     "fromKb": 1292
+    },
+    {
+     "name": "tabard_back_orm",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x1024",
+     "kb": 119,
+     "fromKb": 754
+    },
+    {
+     "name": "tabard_back_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x2048",
+     "kb": 431,
+     "fromKb": 3863
+    },
+    {
+     "name": "tabard_front_normal",
+     "slots": "normalTexture",
+     "mode": "uastc",
+     "size": "512x1024",
+     "kb": 529,
+     "fromKb": 998
+    },
+    {
+     "name": "tabard_front_orm",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x1024",
+     "kb": 119,
+     "fromKb": 640
+    },
+    {
+     "name": "tabard_front_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x2048",
+     "kb": 421,
+     "fromKb": 3160
+    }
+   ]
+  },
+  "knight.variants.glb": {
+   "fromMB": 3.34,
+   "toMB": 2.17,
+   "textures": []
+  },
+  "assets/barrel.glb": {
+   "fromMB": 0.71,
+   "toMB": 0.53,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 2229,
+     "of": 3413
+    }
+   ],
+   "textures": [
+    {
+     "name": "barrel_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 209,
+     "fromKb": 214
+    },
+    {
+     "name": "barrel_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 55,
+     "fromKb": 158
+    },
+    {
+     "name": "barrel_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 196,
+     "fromKb": 228
+    }
+   ]
+  },
+  "assets/campfire.glb": {
+   "fromMB": 1.24,
+   "toMB": 0.81,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 3852,
+     "of": 3899
+    }
+   ],
+   "textures": [
+    {
+     "name": "campfire_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 318,
+     "fromKb": 492
+    },
+    {
+     "name": "campfire_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 89,
+     "fromKb": 291
+    },
+    {
+     "name": "campfire_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 239,
+     "fromKb": 271
+    }
+   ]
+  },
+  "assets/crate.glb": {
+   "fromMB": 0.97,
+   "toMB": 0.67,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 2279,
+     "of": 2627
+    }
+   ],
+   "textures": [
+    {
+     "name": "crate_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 271,
+     "fromKb": 332
+    },
+    {
+     "name": "crate_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 83,
+     "fromKb": 245
+    },
+    {
+     "name": "crate_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 238,
+     "fromKb": 308
+    }
+   ]
+  },
+  "assets/hall_throne.glb": {
+   "fromMB": 1.08,
+   "toMB": 0.56,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 4672,
+     "of": 8270
+    }
+   ],
+   "textures": [
+    {
+     "name": "NormalGL_591adc5a-4842-4900-9772-64bd859ba98e",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 113,
+     "fromKb": 180
+    },
+    {
+     "name": "Color_591adc5a-4842-4900-9772-64bd859ba98e",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 258,
+     "fromKb": 558
+    },
+    {
+     "name": "ORM_591adc5a-4842-4900-9772-64bd859ba98e",
+     "slots": "metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 42,
+     "fromKb": 133
+    }
+   ]
+  },
+  "assets/hall_brazier.glb": {
+   "fromMB": 1.05,
+   "toMB": 0.55,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 5370,
+     "of": 5924
+    }
+   ],
+   "textures": [
+    {
+     "name": "NormalGL_22ce6dbf-7d99-4dec-8a7a-7cb8f362cb63",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 62,
+     "fromKb": 122
+    },
+    {
+     "name": "Color_22ce6dbf-7d99-4dec-8a7a-7cb8f362cb63",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 240,
+     "fromKb": 381
+    },
+    {
+     "name": "ORM_22ce6dbf-7d99-4dec-8a7a-7cb8f362cb63",
+     "slots": "metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 88,
+     "fromKb": 360
+    }
+   ]
+  },
+  "assets/debris_planks.glb": {
+   "fromMB": 1.33,
+   "toMB": 0.86,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 4768,
+     "of": 6202
+    }
+   ],
+   "textures": [
+    {
+     "name": "debris_planks_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 301,
+     "fromKb": 413
+    },
+    {
+     "name": "debris_planks_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 92,
+     "fromKb": 293
+    },
+    {
+     "name": "debris_planks_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 253,
+     "fromKb": 349
+    }
+   ]
+  },
+  "assets/hall_truss.glb": {
+   "fromMB": 1.12,
+   "toMB": 0.62,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 5660,
+     "of": 8418
+    }
+   ],
+   "textures": [
+    {
+     "name": "NormalGL_164cd9c7-36b3-40f3-ab84-a62b201e6da4",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 116,
+     "fromKb": 199
+    },
+    {
+     "name": "Color_164cd9c7-36b3-40f3-ab84-a62b201e6da4",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 250,
+     "fromKb": 426
+    },
+    {
+     "name": "ORM_164cd9c7-36b3-40f3-ab84-a62b201e6da4",
+     "slots": "metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 74,
+     "fromKb": 243
+    }
+   ]
+  },
+  "assets/battering_ram.glb": {
+   "fromMB": 1.66,
+   "toMB": 0.76,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 3346,
+     "of": 10914
+    }
+   ],
+   "textures": [
+    {
+     "name": "battering_ram_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 270,
+     "fromKb": 496
+    },
+    {
+     "name": "battering_ram_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 94,
+     "fromKb": 478
+    },
+    {
+     "name": "battering_ram_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 219,
+     "fromKb": 367
+    }
+   ]
+  },
+  "assets/cart.glb": {
+   "fromMB": 1.68,
+   "toMB": 0.79,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 3942,
+     "of": 11811
+    }
+   ],
+   "textures": [
+    {
+     "name": "cart_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 266,
+     "fromKb": 522
+    },
+    {
+     "name": "cart_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 90,
+     "fromKb": 387
+    },
+    {
+     "name": "cart_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 221,
+     "fromKb": 401
+    }
+   ]
+  },
+  "assets/hall_pier.glb": {
+   "fromMB": 1.13,
+   "toMB": 1.57,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 3230,
+     "of": 10778
+    }
+   ],
+   "textures": [
+    {
+     "name": "NormalGL_5d10d35b-7f08-48d1-b0ca-7e9022142c20",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 500,
+     "fromKb": 278
+    },
+    {
+     "name": "Color_5d10d35b-7f08-48d1-b0ca-7e9022142c20",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 828,
+     "fromKb": 442
+    },
+    {
+     "name": "ORM_5d10d35b-7f08-48d1-b0ca-7e9022142c20",
+     "slots": "metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 126,
+     "fromKb": 156
+    }
+   ]
+  },
+  "assets/hall_wall_bay.glb": {
+   "fromMB": 1.28,
+   "toMB": 1.58,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 4268,
+     "of": 11764
+    }
+   ],
+   "textures": [
+    {
+     "name": "NormalGL_2f0d5c58-3fee-4370-93aa-4dc5f8880e4f",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 447,
+     "fromKb": 264
+    },
+    {
+     "name": "Color_2f0d5c58-3fee-4370-93aa-4dc5f8880e4f",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 838,
+     "fromKb": 560
+    },
+    {
+     "name": "ORM_2f0d5c58-3fee-4370-93aa-4dc5f8880e4f",
+     "slots": "metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 147,
+     "fromKb": 163
+    }
+   ]
+  },
+  "assets/palisade.glb": {
+   "fromMB": 2.18,
+   "toMB": 0.91,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 5212,
+     "of": 7602
+    }
+   ],
+   "textures": [
+    {
+     "name": "palisade_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 293,
+     "fromKb": 693
+    },
+    {
+     "name": "palisade_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 77,
+     "fromKb": 535
+    },
+    {
+     "name": "palisade_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 238,
+     "fromKb": 563
+    }
+   ]
+  },
+  "assets/cart_broken.glb": {
+   "fromMB": 2.83,
+   "toMB": 0.8,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 4481,
+     "of": 13904
+    }
+   ],
+   "textures": [
+    {
+     "name": "cart_broken_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 263,
+     "fromKb": 969
+    },
+    {
+     "name": "cart_broken_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 88,
+     "fromKb": 737
+    },
+    {
+     "name": "cart_broken_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 214,
+     "fromKb": 741
+    }
+   ]
+  },
+  "assets/bridge_parapet.glb": {
+   "fromMB": 3.2,
+   "toMB": 0.84,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 3408,
+     "of": 5336
+    }
+   ],
+   "textures": [
+    {
+     "name": "bridge_parapet_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 292,
+     "fromKb": 1099
+    },
+    {
+     "name": "bridge_parapet_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 83,
+     "fromKb": 859
+    },
+    {
+     "name": "bridge_parapet_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 250,
+     "fromKb": 984
+    }
+   ]
+  },
+  "assets/mantlet.glb": {
+   "fromMB": 3.04,
+   "toMB": 0.78,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 4342,
+     "of": 7587
+    }
+   ],
+   "textures": [
+    {
+     "name": "mantlet_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 273,
+     "fromKb": 1066
+    },
+    {
+     "name": "mantlet_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 86,
+     "fromKb": 877
+    },
+    {
+     "name": "mantlet_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 232,
+     "fromKb": 868
+    }
+   ]
+  },
+  "assets/gate_door_broken.glb": {
+   "fromMB": 3.24,
+   "toMB": 0.8,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 4448,
+     "of": 6127
+    }
+   ],
+   "textures": [
+    {
+     "name": "gate_door_broken_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 288,
+     "fromKb": 1167
+    },
+    {
+     "name": "gate_door_broken_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 86,
+     "fromKb": 918
+    },
+    {
+     "name": "gate_door_broken_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 240,
+     "fromKb": 950
+    }
+   ]
+  },
+  "assets/trebuchet_arm.glb": {
+   "fromMB": 3.04,
+   "toMB": 0.88,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 4064,
+     "of": 13549
+    }
+   ],
+   "textures": [
+    {
+     "name": "trebuchet_arm_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 263,
+     "fromKb": 878
+    },
+    {
+     "name": "trebuchet_arm_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 91,
+     "fromKb": 873
+    },
+    {
+     "name": "trebuchet_arm_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 223,
+     "fromKb": 722
+    }
+   ]
+  },
+  "assets/rubble_pile.glb": {
+   "fromMB": 3.9,
+   "toMB": 0.94,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 7221,
+     "of": 8089
+    }
+   ],
+   "textures": [
+    {
+     "name": "rubble_pile_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 289,
+     "fromKb": 1367
+    },
+    {
+     "name": "rubble_pile_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 85,
+     "fromKb": 944
+    },
+    {
+     "name": "rubble_pile_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 243,
+     "fromKb": 1248
+    }
+   ]
+  },
+  "assets/portcullis.glb": {
+   "fromMB": 3.76,
+   "toMB": 0.86,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 5426,
+     "of": 10076
+    }
+   ],
+   "textures": [
+    {
+     "name": "portcullis_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 289,
+     "fromKb": 1308
+    },
+    {
+     "name": "portcullis_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 87,
+     "fromKb": 1147
+    },
+    {
+     "name": "portcullis_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 239,
+     "fromKb": 961
+    }
+   ]
+  },
+  "assets/rock_outcrop.glb": {
+   "fromMB": 4.29,
+   "toMB": 1.06,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 8550,
+     "of": 9838
+    }
+   ],
+   "textures": [
+    {
+     "name": "rock_outcrop_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 312,
+     "fromKb": 1472
+    },
+    {
+     "name": "rock_outcrop_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "512x512",
+     "kb": 89,
+     "fromKb": 1069
+    },
+    {
+     "name": "rock_outcrop_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 260,
+     "fromKb": 1299
+    }
+   ]
+  },
+  "assets/trebuchet_frame.glb": {
+   "fromMB": 8.36,
+   "toMB": 2,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 8814,
+     "of": 29384
+    }
+   ],
+   "textures": [
+    {
+     "name": "normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 738,
+     "fromKb": 2759
+    },
+    {
+     "name": "trebuchet_frame_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 211,
+     "fromKb": 2721
+    },
+    {
+     "name": "trebuchet_frame_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 648,
+     "fromKb": 2184
+    }
+   ]
+  },
+  "assets/wall_ruined.glb": {
+   "fromMB": 7.97,
+   "toMB": 3.23,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 12362,
+     "of": 19740
+    },
+    {
+     "lod": 2,
+     "tris": 9122,
+     "of": 19740
+    }
+   ],
+   "textures": [
+    {
+     "name": "wall_ruined_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 1032,
+     "fromKb": 2691
+    },
+    {
+     "name": "wall_ruined_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 258,
+     "fromKb": 1968
+    },
+    {
+     "name": "wall_ruined_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 870,
+     "fromKb": 2271
+    }
+   ]
+  },
+  "assets/curtain_wall.glb": {
+   "fromMB": 9.17,
+   "toMB": 2.13,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 5672,
+     "of": 14293
+    },
+    {
+     "lod": 2,
+     "tris": 4732,
+     "of": 14293
+    }
+   ],
+   "textures": [
+    {
+     "name": "curtain_wall_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 826,
+     "fromKb": 3097
+    },
+    {
+     "name": "curtain_wall_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 195,
+     "fromKb": 2343
+    },
+    {
+     "name": "curtain_wall_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 763,
+     "fromKb": 3419
+    }
+   ]
+  },
+  "assets/tower.glb": {
+   "fromMB": 9.98,
+   "toMB": 2.47,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 8411,
+     "of": 28043
+    },
+    {
+     "lod": 2,
+     "tris": 3364,
+     "of": 28043
+    }
+   ],
+   "textures": [
+    {
+     "name": "tower_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 913,
+     "fromKb": 3161
+    },
+    {
+     "name": "tower_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 230,
+     "fromKb": 3030
+    },
+    {
+     "name": "tower_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 779,
+     "fromKb": 2868
+    }
+   ]
+  },
+  "assets/gate_arch.glb": {
+   "fromMB": 11.81,
+   "toMB": 2.46,
+   "lods": [
+    {
+     "lod": 1,
+     "tris": 10390,
+     "of": 23494
+    },
+    {
+     "lod": 2,
+     "tris": 7464,
+     "of": 23494
+    }
+   ],
+   "textures": [
+    {
+     "name": "gate_arch_normal",
+     "slots": "normalTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 826,
+     "fromKb": 3922
+    },
+    {
+     "name": "gate_arch_ORM",
+     "slots": "occlusionTexture+metallicRoughnessTexture",
+     "mode": "etc1s",
+     "size": "1024x1024",
+     "kb": 213,
+     "fromKb": 3211
+    },
+    {
+     "name": "gate_arch_baseColor",
+     "slots": "baseColorTexture",
+     "mode": "etc1s",
+     "size": "2048x2048",
+     "kb": 760,
+     "fromKb": 4096
+    }
+   ]
+  }
+ },
+ "generated": "2026-12-07T22:31:08.988Z",
+ "totalMB": 71.78
+}

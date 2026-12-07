@@ -1,0 +1,411 @@
+{
+ "_source": "hand-edited short cut (the long version is intro.json.long; build_intro.mjs would overwrite this)",
+ "id": "intro",
+ "duration": 19.4,
+ "skipAfter": 1,
+ "skipHold": 0.6,
+ "letterbox": {
+  "ratio": 2.39,
+  "in": 0.55,
+  "out": 0.4
+ },
+ "handheld": {
+  "deg": 0.15,
+  "hz": 0.7
+ },
+ "handback": {
+  "at": 17.4,
+  "blend": 0
+ },
+ "knightEnd": [
+  0,
+  0,
+  55
+ ],
+ "shots": [
+  {
+   "id": "1",
+   "t0": 0,
+   "t1": 2.2,
+   "cut": true,
+   "ease": "inOutSine",
+   "space": "world",
+   "fov": [
+    [
+     0,
+     28
+    ],
+    [
+     1,
+     28
+    ]
+   ],
+   "pos": [
+    [
+     0,
+     [
+      0.25,
+      1.9,
+      43.4
+     ]
+    ],
+    [
+     1,
+     [
+      0.25,
+      2.5,
+      44.9
+     ]
+    ]
+   ],
+   "look": [
+    [
+     0,
+     [
+      0,
+      1.25,
+      66
+     ]
+    ],
+    [
+     1,
+     [
+      0,
+      1.6,
+      70
+     ]
+    ]
+   ],
+   "vignette": 0.55,
+   "note": "wide from the door arch; the seal falls shut behind him"
+  },
+  {
+   "id": "3a",
+   "t0": 2.2,
+   "t1": 3.5,
+   "cut": true,
+   "ease": "linear",
+   "anchor": "boss_gate",
+   "fov": [
+    [
+     0,
+     30
+    ],
+    [
+     1,
+     30
+    ]
+   ],
+   "pos": [
+    [
+     0,
+     [
+      -2.7,
+      0.45,
+      -6.4
+     ]
+    ],
+    [
+     1,
+     [
+      -2.55,
+      0.45,
+      -6.1
+     ]
+    ]
+   ],
+   "lookAt": "boss_gate",
+   "lookOffset": [
+    0,
+    0,
+    0
+   ],
+   "vignette": 0.65,
+   "note": "close on the grate: a coal kindles"
+  },
+  {
+   "id": "h1",
+   "t0": 3.5,
+   "t1": 5.7,
+   "cut": true,
+   "ease": "linear",
+   "anchor": "graft:helm_b_73",
+   "track": true,
+   "out": 1.4,
+   "fov": [
+    [
+     0,
+     30
+    ],
+    [
+     1,
+     28
+    ]
+   ],
+   "pos": [
+    [
+     0,
+     [
+      0.35,
+      0.15,
+      0
+     ]
+    ],
+    [
+     1,
+     [
+      0.21,
+      0.15,
+      0
+     ]
+    ]
+   ],
+   "lookAt": "graft:helm_b_73",
+   "lookOffset": [
+    0,
+    0,
+    0
+   ],
+   "lookLag": 6,
+   "vignette": 0.6,
+   "note": "a head on the body whispers"
+  },
+  {
+   "id": "h2",
+   "t0": 5.7,
+   "t1": 8.0,
+   "cut": true,
+   "ease": "linear",
+   "anchor": "graft:helm_a_70",
+   "track": true,
+   "out": 1.4,
+   "fov": [
+    [
+     0,
+     30
+    ],
+    [
+     1,
+     28
+    ]
+   ],
+   "pos": [
+    [
+     0,
+     [
+      -0.45,
+      0.05,
+      0
+     ]
+    ],
+    [
+     1,
+     [
+      -0.27,
+      0.05,
+      0
+     ]
+    ]
+   ],
+   "lookAt": "graft:helm_a_70",
+   "lookOffset": [
+    0,
+    0,
+    0
+   ],
+   "lookLag": 6,
+   "vignette": 0.6,
+   "note": "a head on the body whispers"
+  },
+  {
+   "id": "h3",
+   "t0": 8.0,
+   "t1": 10.2,
+   "cut": true,
+   "ease": "linear",
+   "anchor": "graft:soldier_a_39",
+   "track": true,
+   "out": 2.0,
+   "fov": [
+    [
+     0,
+     32
+    ],
+    [
+     1,
+     30
+    ]
+   ],
+   "pos": [
+    [
+     0,
+     [
+      0,
+      0.45,
+      0.3
+     ]
+    ],
+    [
+     1,
+     [
+      0,
+      0.4,
+      -0.1
+     ]
+    ]
+   ],
+   "lookAt": "graft:soldier_a_39",
+   "lookOffset": [
+    0,
+    0,
+    0
+   ],
+   "lookLag": 6,
+   "vignette": 0.6,
+   "note": "a head on the body whispers"
+  },
+  {
+   "id": "6",
+   "t0": 10.2,
+   "t1": 17.4,
+   "cut": true,
+   "ease": "outSine",
+   "space": "B",
+   "fov": [
+    [
+     0,
+     26
+    ],
+    [
+     1,
+     26
+    ]
+   ],
+   "pos": [
+    [
+     0,
+     [
+      -5.6,
+      1.4,
+      -11.2
+     ]
+    ],
+    [
+     1,
+     [
+      -5.1,
+      1.4,
+      -10.4
+     ]
+    ]
+   ],
+   "lookAt": "boss_head",
+   "lookOffset": [
+    0,
+    -0.25,
+    0
+   ],
+   "lookLag": 3,
+   "vignette": 0.6,
+   "note": "hero, 3/4 front; the slam; title card"
+  },
+  {
+   "id": "7",
+   "t0": 17.4,
+   "t1": 19.4,
+   "gameplay": true,
+   "note": "hard cut to the fight camera; bars out; title holds as an overlay"
+  }
+ ],
+ "tracks": [
+  {
+   "t": 0,
+   "type": "event",
+   "name": "intro_start"
+  },
+  {
+   "t": 0,
+   "type": "knight",
+   "walkTo": [
+    0,
+    55
+   ],
+   "speed": "walk"
+  },
+  {
+   "t": 1.6,
+   "type": "seal",
+   "on": true
+  },
+  {
+   "t": 1.0,
+   "type": "boss",
+   "role": "wake",
+   "endAt": 13.0
+  },
+  {
+   "t": 3.3,
+   "type": "line",
+   "id": "vo_intro_1"
+  },
+  {
+   "t": 5.6,
+   "type": "line",
+   "id": "vo_intro_2"
+  },
+  {
+   "t": 7.9,
+   "type": "line",
+   "id": "vo_intro_3"
+  },
+  {
+   "t": 10.2,
+   "type": "line",
+   "id": "vo_intro_4"
+  },
+  {
+   "t": 11.6,
+   "type": "line",
+   "id": "vo_intro_5"
+  },
+  {
+   "t": 15.2,
+   "type": "boss",
+   "role": "slam",
+   "activeAt": 15.2
+  },
+  {
+   "t": 15.2,
+   "type": "shake",
+   "trauma": 0.7
+  },
+  {
+   "t": 15.2,
+   "type": "event",
+   "name": "intro_slam"
+  },
+  {
+   "t": 15.4,
+   "type": "title",
+   "hold": 2.5,
+   "in": 0.8,
+   "out": 0.7
+  },
+  {
+   "t": 17.4,
+   "type": "event",
+   "name": "fight_start"
+  }
+ ],
+ "endState": {
+  "sealed": true,
+  "knight": [
+   0,
+   0,
+   55
+  ],
+  "bossAwake": true,
+  "bossBar": true,
+  "lock": true
+ }
+}

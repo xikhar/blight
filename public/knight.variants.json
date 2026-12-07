@@ -1,0 +1,160 @@
+{
+ "variants": [
+  {
+   "name": "Walk_ref",
+   "slot": "Walk",
+   "source": "keyed from video reference",
+   "speed_mps": 1.1
+  },
+  {
+   "name": "Run_ref",
+   "slot": "Run",
+   "source": "keyed from video reference",
+   "speed_mps": 3.2
+  },
+  {
+   "name": "Walk_cmu_2_fix",
+   "slot": "Walk",
+   "source": "CMU mocap, feet straightened",
+   "speed_mps": 1.261
+  },
+  {
+   "name": "Run_cmu_1_fix",
+   "slot": "Run",
+   "source": "CMU mocap, feet straightened",
+   "speed_mps": 3.562
+  },
+  {
+   "name": "Run_cmu_2_fix",
+   "slot": "Run",
+   "source": "CMU mocap, feet straightened",
+   "speed_mps": 3.114
+  },
+  {
+   "name": "Walk_cmu_3_fix",
+   "slot": "Walk",
+   "source": "CMU mocap, feet straightened",
+   "speed_mps": 1.121
+  },
+  {
+   "name": "Walk_current",
+   "slot": "Walk",
+   "source": "current (Hunyuan 1, widened)",
+   "speed_mps": 1.22
+  },
+  {
+   "name": "Walk_keyed",
+   "slot": "Walk",
+   "source": "old hand-keyed",
+   "speed_mps": 1.178
+  },
+  {
+   "name": "Walk_hunyuan_1",
+   "slot": "Walk",
+   "source": "Hunyuan Motion: calm walk, seed 11",
+   "speed_mps": 1.221
+  },
+  {
+   "name": "Walk_hunyuan_2",
+   "slot": "Walk",
+   "source": "Hunyuan Motion: calm walk, seed 23",
+   "speed_mps": 1.271
+  },
+  {
+   "name": "Walk_hunyuan_3",
+   "slot": "Walk",
+   "source": "Hunyuan Motion: soldier march",
+   "speed_mps": 1.455
+  },
+  {
+   "name": "Walk_cmu_1",
+   "slot": "Walk",
+   "source": "CMU mocap",
+   "speed_mps": 1.478
+  },
+  {
+   "name": "Walk_cmu_2",
+   "slot": "Walk",
+   "source": "CMU mocap",
+   "speed_mps": 1.261
+  },
+  {
+   "name": "Walk_cmu_3",
+   "slot": "Walk",
+   "source": "CMU mocap",
+   "speed_mps": 1.121
+  },
+  {
+   "name": "Walk_cmu_4",
+   "slot": "Walk",
+   "source": "CMU mocap, slow",
+   "speed_mps": 0.644
+  },
+  {
+   "name": "Run_current",
+   "slot": "Run",
+   "source": "current (Hunyuan jog 1, widened)",
+   "speed_mps": 2.75
+  },
+  {
+   "name": "Run_keyed",
+   "slot": "Run",
+   "source": "old hand-keyed",
+   "speed_mps": 2.7
+  },
+  {
+   "name": "Run_hunyuan_1",
+   "slot": "Run",
+   "source": "Hunyuan Motion: jog, seed 11",
+   "speed_mps": 2.75
+  },
+  {
+   "name": "Run_hunyuan_2",
+   "slot": "Run",
+   "source": "Hunyuan Motion: jog, seed 23",
+   "speed_mps": 2.923
+  },
+  {
+   "name": "Run_hunyuan_3",
+   "slot": "Run",
+   "source": "Hunyuan Motion: run, seed 11",
+   "speed_mps": 3.062
+  },
+  {
+   "name": "Run_hunyuan_4",
+   "slot": "Run",
+   "source": "Hunyuan Motion: run, seed 23",
+   "speed_mps": 3.295
+  },
+  {
+   "name": "Run_cmu_1",
+   "slot": "Run",
+   "source": "CMU mocap",
+   "speed_mps": 3.562
+  },
+  {
+   "name": "Run_cmu_2",
+   "slot": "Run",
+   "source": "CMU mocap",
+   "speed_mps": 3.114
+  },
+  {
+   "name": "Run_cmu_3",
+   "slot": "Run",
+   "source": "CMU mocap",
+   "speed_mps": 2.881
+  },
+  {
+   "name": "Sprint_current",
+   "slot": "Run",
+   "source": "sprint derived from current run",
+   "speed_mps": 3.36
+  },
+  {
+   "name": "Sprint_keyed",
+   "slot": "Run",
+   "source": "old hand-keyed sprint",
+   "speed_mps": 4.4
+  }
+ ]
+}
